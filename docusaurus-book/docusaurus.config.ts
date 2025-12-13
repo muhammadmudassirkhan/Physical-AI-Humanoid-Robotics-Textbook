@@ -18,7 +18,7 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://muhammadmudassirkhan.vercel.app',
+  url: 'https://github.com/muhammadmudassirkhan/Physical-AI-Humanoid-Robotics-Textbook.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/Physical-AI-Humanoid-Robotics-Textbook/',
@@ -27,6 +27,8 @@ const config: Config = {
   // If you aren't using GitHub pages, you don't need these.
   organizationName: 'muhammadmudassirkhan', // Usually your GitHub org/user name.
   projectName: 'Physical-AI-Humanoid-Robotics-Textbook', // Usually your repo name.
+
+  deploymentBranch: 'gh-pages',
 
   onBrokenLinks: 'throw',
 
